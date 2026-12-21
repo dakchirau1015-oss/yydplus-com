@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://yydplus.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://yydplus.com/board/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -567,6 +567,12 @@
   <url>
     <loc>https://yydplus.com/board/%EC%BF%A0%ED%8C%A1-%ED%8C%90%EB%A7%A4%EB%9F%89-%EC%A6%9D%EA%B0%80-%EC%97%85%EC%B2%B4-%EB%8B%A8%EA%B0%80%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%A0-%EB%84%A4-%EA%B0%80%EC%A7%80-%EC%88%AB%EC%9E%90/</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yydplus.com/board/%EA%B5%AC%EB%A7%A4%ED%8F%89-%EC%97%85%EC%B2%B4-%EA%B1%B4%EC%88%98%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%A0-%EC%84%B8-%EA%B0%80%EC%A7%80-%EB%B0%98%EC%98%81-%EC%A1%B0%EA%B1%B4/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
